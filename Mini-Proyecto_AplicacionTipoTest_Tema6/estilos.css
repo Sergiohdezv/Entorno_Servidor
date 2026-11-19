@@ -1,0 +1,191 @@
+:root {
+    --noche: #14182e;
+    --papel: #eceff7;
+    --butaca: #b3122d;
+    --oro: #e8b339;
+    --acierto: #1f7a4d;
+    --texto: #1d2033;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 1rem 3rem;
+    background: var(--noche);
+    color: var(--texto);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.cabecera {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 3rem 0 2rem;
+    color: var(--papel);
+    text-align: center;
+}
+
+.cabecera h1 {
+    margin: 0 0 0.5rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.6rem;
+    letter-spacing: 0.02em;
+    color: var(--oro);
+}
+
+.cabecera p {
+    margin: 0;
+    font-size: 1.05rem;
+    opacity: 0.85;
+}
+
+main {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Tarjetas de pregunta: borde izquierdo con forma de entrada */
+.pregunta {
+    margin: 0 0 1.25rem;
+    padding: 1.25rem 1.5rem 1rem;
+    background: var(--papel);
+    border: none;
+    border-left: 8px solid var(--butaca);
+    border-radius: 4px 14px 14px 4px;
+}
+
+.pregunta legend {
+    padding: 0.15rem 0.8rem;
+    background: var(--butaca);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 999px;
+}
+
+.enunciado {
+    margin: 0.5rem 0 0.8rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+}
+
+.opcion {
+    display: block;
+    margin-bottom: 0.4rem;
+    padding: 0.55rem 0.8rem;
+    background: #fff;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.opcion:hover {
+    border-color: var(--oro);
+}
+
+.opcion:has(input:checked) {
+    border-color: var(--butaca);
+    background: #fbeaee;
+}
+
+.opcion input {
+    margin-right: 0.5rem;
+    accent-color: var(--butaca);
+}
+
+button,
+.repetir {
+    display: block;
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 0.9rem;
+    background: var(--oro);
+    color: var(--noche);
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover,
+.repetir:hover {
+    background: #f5c85a;
+}
+
+button:focus-visible,
+.repetir:focus-visible,
+.opcion input:focus-visible {
+    outline: 3px solid var(--papel);
+    outline-offset: 2px;
+}
+
+/* Resultado */
+.resultado {
+    padding: 2rem 1.5rem;
+    background: var(--papel);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.nota {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 4rem;
+    font-weight: bold;
+    color: var(--butaca);
+}
+
+.perfecto {
+    color: var(--acierto);
+    font-weight: bold;
+}
+
+.resultado h2 {
+    margin: 2rem 0 1rem;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.fallo {
+    margin-bottom: 1rem;
+    padding: 1rem 1.2rem;
+    background: #fff;
+    border-left: 6px solid var(--butaca);
+    border-radius: 6px;
+    text-align: left;
+}
+
+.fallo .enunciado {
+    margin-top: 0;
+}
+
+.tu-respuesta {
+    margin: 0.2rem 0;
+    color: var(--butaca);
+}
+
+.correcta {
+    margin: 0.2rem 0;
+    color: var(--acierto);
+    font-weight: bold;
+}
+
+@media (max-width: 480px) {
+    .cabecera h1 {
+        font-size: 2rem;
+    }
+}
+
+.aviso {
+    padding: 1.2rem;
+    background: var(--papel);
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
