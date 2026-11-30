@@ -1,0 +1,30 @@
+/* ---------- Base ---------- */
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; color: #222; }
+header { background: #111; color: #fff; padding: 10px 20px; }
+header h1 { margin: 0; color: #ffcc00; }
+nav ul { list-style: none; display: flex; gap: 15px; padding: 0; }
+nav a { color: #fff; text-decoration: none; }
+nav a:hover { color: #ffcc00; }
+main { max-width: 1000px; margin: 20px auto; padding: 0 15px; }
+footer { background: #111; color: #fff; text-align: center; padding: 10px; }
+
+/* ---------- Componentes ---------- */
+.caja { background: #fff; padding: 10px; border-radius: 6px; display: flex; flex-wrap: wrap; gap: 8px; }
+.fila { display: flex; gap: 10px; flex-wrap: wrap; }
+.tarjeta { background: #fff; padding: 10px; border-radius: 6px; margin-bottom: 10px; flex: 1; min-width: 250px; }
+.boton, button { background: #ffcc00; color: #000; border: 0; padding: 6px 10px; border-radius: 4px; text-decoration: none; cursor: pointer; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #ccc; padding: 6px; text-align: center; }
+th { background: #111; color: #fff; }
+blockquote { background: #fff; border-left: 4px solid #ffcc00; margin: 10px 0; padding: 10px; }
+
+/* ---------- Mensajes ---------- */
+.msg { padding: 8px; border-radius: 4px; }
+.ok { background: #d4edda; }
+.error { background: #f8d7da; }
+
+/* ---------- Calendario y paginación ---------- */
+.calendario td { height: 60px; width: 14%; }
+.con-cita { background: #ffe680; }
+.paginas a { padding: 4px 8px; background: #fff; text-decoration: none; }
+.paginas .actual { background: #ffcc00; }
